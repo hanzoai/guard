@@ -1,5 +1,7 @@
 # Hanzo Guard 🛡️
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/guard&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/guard&ref=main&action=edit)
+
 [![Crates.io](https://img.shields.io/crates/v/hanzo-guard.svg)](https://crates.io/crates/hanzo-guard)
 [![Documentation](https://docs.rs/hanzo-guard/badge.svg)](https://docs.rs/hanzo-guard)
 [![CI](https://github.com/hanzoai/guard/actions/workflows/ci.yml/badge.svg)](https://github.com/hanzoai/guard/actions/workflows/ci.yml)
